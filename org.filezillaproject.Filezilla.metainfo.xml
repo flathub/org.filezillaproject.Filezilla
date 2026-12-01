@@ -5,6 +5,7 @@
   <id>org.filezillaproject.Filezilla</id>
   <name>FileZilla</name>
   <summary>Fast and reliable FTP client</summary>
+  <summary xml:lang="de">Schnell und zuverlässiger FTP Klient</summary>
   <project_license>GPL-2.0-or-later</project_license>
   <metadata_license>CC0-1.0</metadata_license>
   <developer_name>Tim Kosse</developer_name>
@@ -123,6 +124,7 @@
     <keyword>file transfer</keyword>
     <keyword>sftp client</keyword>
   </keywords>
+  <keywords xml:lang="de"><keyword>ftp klient</keyword><keyword>dateitransfer</keyword><keyword>sftp klient</keyword></keywords>
   <branding>
     <color type="primary" scheme_preference="light">#FF69B4</color>
     <color type="primary" scheme_preference="dark">#6A1B4E</color>
