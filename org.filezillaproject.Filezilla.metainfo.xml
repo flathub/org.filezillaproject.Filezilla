@@ -5,6 +5,7 @@
   <id>org.filezillaproject.Filezilla</id>
   <name>FileZilla</name>
   <summary>Fast and reliable FTP client</summary>
+  <summary xml:lang="fr">Un client FTP rapide et fiable</summary>
   <project_license>GPL-2.0-or-later</project_license>
   <metadata_license>CC0-1.0</metadata_license>
   <developer_name>Tim Kosse</developer_name>
