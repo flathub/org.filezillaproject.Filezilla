@@ -102,8 +102,8 @@
             "is-important": true
           },
           "type": "archive",
-          "url": "https://sources.archlinux.org/other/packages/libfilezilla/libfilezilla-0.60.0.tar.xz",
-          "sha512": "0f3baef9b610eaa6bf073b77ea370d22ce422ce14576fc5ceafbb9297da0e9561cb80de1c37c66f5de38231b0009f7daffe56b803b4dcd1b26e8302e6850fca5"
+          "url": "https://sources.archlinux.org/other/packages/libfilezilla/libfilezilla-0.60.1.tar.xz",
+          "sha512": "d835431f0ff53a437a234e69fdd62c93309b250a924861b30f3c7b3cf0dab6d76f2acc96aea9c6b57c7454678e0f36354ac9091dedd61dad09cbb928a3722ad9"
         }
       ]
     },
