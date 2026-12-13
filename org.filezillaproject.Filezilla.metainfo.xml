@@ -5,30 +5,50 @@
   <id>org.filezillaproject.Filezilla</id>
   <name>FileZilla</name>
   <summary>Fast and reliable FTP client</summary>
+  <summary xml:lang="de">Schneller und zuverlässiger FTP-Client</summary>
   <project_license>GPL-2.0-or-later</project_license>
   <metadata_license>CC0-1.0</metadata_license>
   <developer_name>Tim Kosse</developer_name>
   <description>
     <p>FileZilla is a graphical FTP, FTPS and SFTP client. It is platform independent and supports all major desktop operating systems.</p>
+    <p xml:lang="de">FileZilla ist ein grafischer Client für FTP, FTPS und SFTP. Er ist plattformunabhängig und unterstützt alle gängigen Desktop-Betriebssysteme.</p>
     <ul>
       <li>Easy to use</li>
+      <li xml:lang="de">Einfache Bedienung</li>
       <li>Supports FTP, FTP over SSL/TLS (FTPS) and SSH File Transfer Protocol (SFTP)</li>
+      <li xml:lang="de">Unterstützt FTP, FTP über SSL/TLS (FTPS) und das SSH File Transfer Protocol (SFTP)</li>
       <li>Cross-platform. Runs on Windows, Linux, *BSD, OSX and more</li>
+      <li xml:lang="de">Läuft unter Windows, Linux, *BSD, macOS und weiteren Betriebssystemen</li>
       <li>IPv6 support</li>
+      <li xml:lang="de">Unterstützung für IPv6</li>
       <li>Available in many languages</li>
+      <li xml:lang="de">In vielen Sprachen verfügbar</li>
       <li>Supports resume and transfer of large files &gt;4GB</li>
+      <li xml:lang="de">Überträgt Dateien mit mehr als 4 GB und kann unterbrochene Übertragungen fortsetzen</li>
       <li>Powerful Site Manager and transfer queue</li>
+      <li xml:lang="de">Umfangreicher Servermanager und Übertragungswarteschlange</li>
       <li>Bookmark</li>
+      <li xml:lang="de">Lesezeichen</li>
       <li>Drag and drop support</li>
+      <li xml:lang="de">Unterstützung für Ziehen und Ablegen</li>
       <li>Configurable Speed limits</li>
+      <li xml:lang="de">Einstellbare Geschwindigkeitsbegrenzungen</li>
       <li>Filename filters</li>
+      <li xml:lang="de">Dateinamenfilter</li>
       <li>Directory Comparison</li>
+      <li xml:lang="de">Verzeichnisvergleich</li>
       <li>Network configuration wizard</li>
+      <li xml:lang="de">Assistent für die Netzwerkkonfiguration</li>
       <li>The ability to use Notepad or any other program to edit a file online</li>
+      <li xml:lang="de">Bearbeitung von Dateien auf dem Server mit Notepad oder einem anderen Programm</li>
       <li>HTTP/1.1, SOCKS5 and FTP Proxy support</li>
+      <li xml:lang="de">Unterstützung für HTTP/1.1-, SOCKS5- und FTP-Proxys</li>
       <li>Logging to file</li>
+      <li xml:lang="de">Protokollierung in einer Datei</li>
       <li>Synchronized directory browsing</li>
+      <li xml:lang="de">Synchronisierter Verzeichniswechsel</li>
       <li>Remote file search</li>
+    <li xml:lang="de">Dateisuche auf dem Server</li>
     </ul>
   </description>
   <releases>
@@ -36,6 +56,7 @@
       <description>
         <ul>
           <li>macOS: Fixed a regression in toolbar sizing with certain screen resolutions</li>
+        <li xml:lang="de">macOS: Die Symbolleiste wird bei bestimmten Bildschirmauflösungen wieder in der richtigen Größe angezeigt</li>
         </ul>
       </description>
     </release>
@@ -114,6 +135,7 @@
     <screenshot type="default">
       <image>https://raw.githubusercontent.com/flathub/org.filezillaproject.Filezilla/dd6a72ca3e1451a5b264ce2d3169497de3063f56/screenshot.png</image>
       <caption>Main screen of FileZilla</caption>
+    <caption xml:lang="de">Hauptfenster von FileZilla</caption>
     </screenshot>
   </screenshots>
   <content_rating type="oars-1.1"/>
@@ -122,7 +144,7 @@
     <keyword>ftp client</keyword>
     <keyword>file transfer</keyword>
     <keyword>sftp client</keyword>
-  </keywords>
+  <keyword xml:lang="de">FTP-Client</keyword><keyword xml:lang="de">Dateiübertragung</keyword><keyword xml:lang="de">SFTP-Client</keyword></keywords>
   <branding>
     <color type="primary" scheme_preference="light">#FF69B4</color>
     <color type="primary" scheme_preference="dark">#6A1B4E</color>
