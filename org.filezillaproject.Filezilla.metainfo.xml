@@ -3,12 +3,12 @@
 <!-- Copyright 2016 Tim Kosse <tim.kosse@filezilla-project.org> -->
 <component type="desktop-application">
   <id>org.filezillaproject.Filezilla</id>
-  <name>FileZilla</name>
+  <name translate="no">FileZilla</name>
   <summary>Fast and reliable FTP client</summary>
   <summary xml:lang="de">Schneller und zuverlässiger FTP-Client</summary>
   <project_license>GPL-2.0-or-later</project_license>
   <metadata_license>CC0-1.0</metadata_license>
-  <developer_name>Tim Kosse</developer_name>
+  <developer_name translate="no">Tim Kosse</developer_name>
   <description>
     <p>FileZilla is a graphical FTP, FTPS and SFTP client. It is platform independent and supports all major desktop operating systems.</p>
     <p xml:lang="de">FileZilla ist ein grafischer Client für FTP, FTPS und SFTP. Er ist plattformunabhängig und unterstützt alle gängigen Desktop-Betriebssysteme.</p>
