@@ -85,8 +85,8 @@
             "url-template": "https://github.com/wxWidgets/wxWidgets/releases/download/v$version/wxWidgets-$version.tar.bz2"
           },
           "type": "archive",
-          "url": "https://github.com/wxWidgets/wxWidgets/releases/download/v3.2.12/wxWidgets-3.2.12.tar.bz2",
-          "sha256": "a62719bb5e1dcc41c1a6fc1eecd499c7ee8521f70402c7b1bb3342a1e16344e0"
+          "url": "https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0/wxWidgets-3.4.0.tar.bz2",
+          "sha256": "e23668b201f7be4379db70006e307414657a1739300c3720f5915947533031f9"
         }
       ]
     },
